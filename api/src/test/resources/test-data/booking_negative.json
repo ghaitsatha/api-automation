@@ -1,0 +1,17 @@
+[
+  {
+    "lastname": "NoFirstName",
+    "totalprice": -10,
+    "depositpaid": true,
+    "bookingdates": { "checkin": "not-a-date", "checkout": "also-not-a-date" },
+    "additionalneeds": "None"
+  },
+  {
+    "firstname": "",
+    "lastname": "EmptyFirst",
+    "totalprice": 0,
+    "depositpaid": false,
+    "bookingdates": { "checkin": "2025-13-01", "checkout": "2025-13-05" },
+    "additionalneeds": ""
+  }
+]
